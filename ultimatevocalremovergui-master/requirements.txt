@@ -21,6 +21,7 @@ pytorch_lightning
 PyYAML
 resampy
 scipy
+six==1.17.0
 soundstretch
 torch==2.8.0
 urllib3
